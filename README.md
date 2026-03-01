@@ -17,11 +17,12 @@
 
 ## 🚀 About Me
 
-- 📍 Based in <b>Moscow, Russia</b>
-- 💼 Senior iOS Engineer — FinTech / trading / crypto / E-com
-- 🧠 Concurrency, networking determinism, architecture invariants
-- 🤖 AI enthusiast — tooling & automation for developer productivity
-- 🧰 Expertise: Swift, SwiftUI, UIKit, Combine, iOS Architecture, Structured concurrency
+- 📍 Based in Moscow, Russia
+- 💼 Lead-level iOS Engineer building FinTech / trading / crypto products at scale
+- 🧠 Focused on deterministic networking, concurrency correctness & state consistency under load
+- 🏗 Designing modular architectures for large Swift codebases (async/await-first)
+- 🤖 Building AI-assisted developer tooling to reduce delivery latency
+- 🧰 Core areas: Swift, SwiftUI, UIKit, Combine, iOS Architecture, Structured Concurrency
 
 <hr/>
 

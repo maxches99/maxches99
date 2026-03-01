@@ -6,11 +6,11 @@
 
 <p align="center">
   <!-- Profile views -->
-  <img src="https://komarev.com/ghpvc/?username=maxchesnikov&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=maxches99&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
   <!-- Followers -->
-  <img src="https://img.shields.io/github/followers/maxchesnikov?label=Followers&style=flat" alt="followers" />
+  <img src="https://img.shields.io/github/followers/maxches99?label=Followers&style=flat" alt="followers" />
   <!-- Stars (optional) -->
-  <img src="https://img.shields.io/github/stars/maxchesnikov?label=Stars&style=flat" alt="stars" />
+  <img src="https://img.shields.io/github/stars/maxches99?label=Stars&style=flat" alt="stars" />
 </p>
 
 <hr/>

@@ -35,7 +35,8 @@ Areas touched: SIL diagnostics, type checker fix-its, stdlib performance, `FileM
 ## 🚀 About Me
 
 - 📍 Based in Moscow, Russia
-- 💼 Senior iOS Engineer building FinTech / trading / crypto products at scale
+- 💼 Core iOS platform engineer @vkcom — design system and UI framework (VKUI) used across VK's iOS apps
+- 📈 Previously: FinTech, trading and crypto products at scale
 - 🧠 Focused on deterministic networking, concurrency correctness & state consistency under load
 - 🏗 Designing modular architectures for large Swift codebases (async/await-first)
 - 🧰 Core areas: Swift, SwiftUI, UIKit, Combine, iOS Architecture, Structured Concurrency
